@@ -1,0 +1,1 @@
+Una arquitectura de software se encargará de estructurar, diseñar y proyectar un proyecto. Indica la estructura, funcionamiento e interacción entre las partes del software; nos ayuda a tener el código organizado para que todo el equipo pueda verlo.
